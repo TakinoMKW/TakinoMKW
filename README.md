@@ -10,7 +10,7 @@
 
 ## 🎥 YouTube
 Je possède également une chaîne YouTube comptant 4k abonnés, ou je fait principalement des tutos & des streams ou je joue avec la commu :D  
-👉 [Cliquez ici pour y accéder](https://www.youtube.com/@LoannMKW)
+👉 [Cliquez ici pour y accéder](https://www.youtube.com/@TakinoMKW)
 
 ---
 
