@@ -1,0 +1,356 @@
+{
+  "20100": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Impossible de se connecter à Internet / serveur WFC",
+    "solution": "Vérifie que ta connexion Wii fonctionne dans les paramètres Internet, que ton DNS est correctement configuré et que le jeu est bien patché pour Wiimmfi.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "20101": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Erreur de connexion ou déconnexion du serveur WFC",
+    "solution": "Réessaie plus tard ou vérifie l'état des serveurs Wiimmfi. Assure-toi que ton pare-feu/routeur ne bloque pas le trafic UDP de la Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "20102": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Profil ou compte banni / suspendu",
+    "solution": "Ton profil ou ta console a été banni temporairement ou définitivement des serveurs Wiimmfi. Consulte la page des bans sur wiimmfi.de pour connaître la durée et la raison.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "20103": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Erreur de connexion serveur (code de réponse invalide)",
+    "solution": "Le serveur n'a pas accepté la requête. Vérifie que ton jeu est bien patché avec la dernière version de Wiimmfi et réessaie plus tard.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "20109": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Identifiant ou profil invalide / corrompu",
+    "solution": "Vérifie que tu utilises bien un jeu patché pour Wiimmfi et que ta sauvegarde n'a pas été modifiée de façon invalide.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "20110": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Service Nintendo Wi-Fi Connection arrêté",
+    "solution": "Le jeu essaie encore de se connecter aux anciens serveurs officiels de Nintendo. Tu dois patcher ton jeu ou configurer le DNS Wiimmfi.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "23887": {
+    "service": "Wiimmfi",
+    "title": "Erreur d'authentification / compte non autorisé",
+    "solution": "Certaines consoles ou émulateurs (Dolphin) mal configurés sont bloqués. Vérifie que tu utilises un NAND réel si tu es sur Dolphin.",
+    "url": "https://wiimmfi.de/error?t=23887"
+  },
+  "23899": {
+    "service": "Wiimmfi",
+    "title": "Accès refusé (console ou émulateur non enregistré)",
+    "solution": "Si tu joues sur Dolphin, assure-toi d'avoir importé un dump de NAND provenant d'une vraie Wii (pas un NAND généré).",
+    "url": "https://wiimmfi.de/error?t=23899"
+  },
+  "23901": {
+    "service": "Wiimmfi",
+    "title": "Code d'erreur générique de validation console",
+    "solution": "Ton jeu ou ton profil n'a pas pu être validé par Wiimmfi. Vérifie ton patch Wiimmfi et la date/heure de ta Wii.",
+    "url": "https://wiimmfi.de/error?t=23901"
+  },
+  "23904": {
+    "service": "Wiimmfi",
+    "title": "Nouvelle console non activée (délai de 7 jours)",
+    "solution": "Wiimmfi impose une période d'attente de 7 jours lors de la première connexion d'une console (protection anti-triche). Reconnecte-toi une fois ce délai écoulé.",
+    "url": "https://wiimmfi.de/error?t=23904"
+  },
+  "23911": {
+    "service": "Wiimmfi",
+    "title": "Console ou profil temporairement bloqué",
+    "solution": "Attends la fin du blocage ou vérifie la raison sur la page des bans Wiimmfi.",
+    "url": "https://wiimmfi.de/error?t=23911"
+  },
+  "23912": {
+    "service": "Wiimmfi",
+    "title": "Profil rejeté (utilisation d'une sauvegarde téléchargée / partagée)",
+    "solution": "Wiimmfi bloque les sauvegardes publiques téléchargées sur Internet. Crée un nouveau permis/profil directement sur ta console.",
+    "url": "https://wiimmfi.de/error?t=23912"
+  },
+  "23913": {
+    "service": "Wiimmfi",
+    "title": "Erreur d'enregistrement de la console",
+    "solution": "Vérifie que l'heure et la date de ta Wii sont exactes et que tu utilises un patch Wiimmfi à jour.",
+    "url": "https://wiimmfi.de/error?t=23913"
+  },
+  "23914": {
+    "service": "Wiimmfi",
+    "title": "Console non autorisée (erreur de certificat / NAND)",
+    "solution": "Vérifie que ton dump NAND est unique et provient d'une console Wii réelle si tu utilises Dolphin.",
+    "url": "https://wiimmfi.de/error?t=23914"
+  },
+  "23915": {
+    "service": "Wiimmfi",
+    "title": "Erreur de connexion au serveur d'authentification Wiimmfi",
+    "solution": "Le serveur d'authentification est temporairement indisponible ou ta connexion est bloquée. Réessaie plus tard.",
+    "url": "https://wiimmfi.de/error?t=23915"
+  },
+  "23917": {
+    "service": "Wiimmfi",
+    "title": "Bannissement actif sur la console",
+    "solution": "Ta console a été bannie de Wiimmfi. Consulte la page officielle des bans sur wiimmfi.de pour voir le motif et la date de fin.",
+    "url": "https://wiimmfi.de/error?t=23917"
+  },
+  "23918": {
+    "service": "Wiimmfi",
+    "title": "Délai d'activation ou vérification en cours",
+    "solution": "Patiente jusqu'à la fin de la période d'attente de 7 jours avant de te reconnecter.",
+    "url": "https://wiimmfi.de/error?t=23918"
+  },
+  "23922": {
+    "service": "Wiimmfi",
+    "title": "Émulateur Dolphin détecté sans NAND valide",
+    "solution": "Pour jouer sur Wiimmfi via Dolphin, tu dois importer le NAND d'une vraie Wii et utiliser une version récente de Dolphin.",
+    "url": "https://wiimmfi.de/error?t=23922"
+  },
+  "23934": {
+    "service": "Wiimmfi",
+    "title": "Patch Wiimmfi obsolète ou non reconnu",
+    "solution": "Mets à jour ton patcher Wiimmfi, CTGP-R ou la dernière version de ton USB Loader GX / WiiFlow.",
+    "url": "https://wiimmfi.de/error?t=23934"
+  },
+  "23951": {
+    "service": "Wiimmfi",
+    "title": "Ancienne version du patch Wiimmfi",
+    "solution": "Le patch Wiimmfi utilisé sur ton jeu (ou ton chargeur USB) est obsolète. Mets à jour ton patcher Wiimmfi ou la dernière version de ton USB Loader.",
+    "url": "https://wiimmfi.de/error?t=23951"
+  },
+  "23952": {
+    "service": "Wiimmfi",
+    "title": "Patch Wiimmfi incompatible avec ce jeu",
+    "solution": "Vérifie que tu utilises la bonne méthode de patch pour ton jeu et mets à jour tes outils homebrew.",
+    "url": "https://wiimmfi.de/error?t=23952"
+  },
+  "23953": {
+    "service": "Wiimmfi",
+    "title": "Erreur de version du client Wiimmfi",
+    "solution": "Mets à jour ton loader, ton patcher ou CTGP-R vers la dernière version disponible.",
+    "url": "https://wiimmfi.de/error?t=23953"
+  },
+  "51030": {
+    "service": "Wii / Réseau",
+    "title": "Point d'accès Wi-Fi introuvable",
+    "solution": "Vérifie que ton réseau Wi-Fi est bien en 2.4 GHz (norme 802.11b/g) et que le SSID est visible. La Wii ne supporte pas le 5 GHz.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "51031": {
+    "service": "Wii / Réseau",
+    "title": "Point d'accès introuvable (signal trop faible ou SSID caché)",
+    "solution": "Rapproche la Wii du routeur, active la diffusion du SSID et vérifie que la bande 2.4 GHz est activée.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "51330": {
+    "service": "Wii / Réseau",
+    "title": "Échec de connexion au point d'accès (WLAN)",
+    "solution": "Vérifie le mot de passe Wi-Fi et le type de sécurité (WEP, WPA ou WPA2-PSK AES). Certains routeurs récents nécessitent un partage de connexion mobile ou un adaptateur Ethernet Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "51331": {
+    "service": "Wii / Réseau",
+    "title": "Clé de sécurité Wi-Fi incorrecte ou incompatible",
+    "solution": "Retape la clé Wi-Fi et vérifie que ton routeur autorise les anciens protocoles de connexion 2.4 GHz (b/g).",
+    "url": "https://wiimmfi.de/error"
+  },
+  "51332": {
+    "service": "Wii / Réseau",
+    "title": "Impossible d'établir la connexion Wi-Fi avec le routeur",
+    "solution": "Redémarre ton routeur, rapproche la Wii ou utilise un mode de compatibilité 802.11b/g.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "51420": {
+    "service": "Wii / Réseau (LAN)",
+    "title": "Adaptateur LAN USB non détecté",
+    "solution": "Vérifie que ton adaptateur Ethernet USB est bien branché à l'arrière de la Wii et qu'il est compatible (puce ASIX AX88772).",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52030": {
+    "service": "Wii / Réseau",
+    "title": "Impossible d'obtenir une adresse IP (DHCP)",
+    "solution": "Vérifie que le serveur DHCP de ton routeur est activé ou configure une adresse IP statique manuellement dans les paramètres de la Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52031": {
+    "service": "Wii / Réseau",
+    "title": "Conflit ou échec d'attribution d'adresse IP",
+    "solution": "Redémarre ta box internet ou attribue manuellement une IP fixe libre à la Wii dans les paramètres de connexion.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52130": {
+    "service": "Wii / Réseau",
+    "title": "Impossible de se connecter à Internet via le routeur",
+    "solution": "La Wii est connectée au routeur mais n'accède pas au web. Vérifie tes paramètres DNS et l'accès Internet du routeur.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52131": {
+    "service": "Wii / Réseau",
+    "title": "Échec de résolution DNS",
+    "solution": "Vérifie les adresses DNS primaire et secondaire saisies dans les paramètres Internet de la Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52230": {
+    "service": "Wii / Réseau",
+    "title": "Échec du test de connexion Internet",
+    "solution": "Vérifie que tes DNS sont correctement saisis et qu'aucun pare-feu ne bloque la Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "52231": {
+    "service": "Wii / Réseau",
+    "title": "Le serveur de test de connexion n'a pas répondu",
+    "solution": "Ta connexion est peut-être bloquée par un pare-feu, un contrôle parental ou un DNS mal configuré.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "60000": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Code ami non reconnu ou erreur de compte",
+    "solution": "Le profil utilisé n'est pas valide sur ce serveur. Il faut parfois créer une nouvelle sauvegarde ou supprimer le code ami local.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "61010": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Serveur de matchmaking plein ou indisponible",
+    "solution": "Le serveur est temporairement surchargé ou en maintenance. Réessaie dans quelques minutes.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "61020": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Connexion perdue avec le serveur de matchmaking",
+    "solution": "Vérifie la stabilité de ta connexion Internet et réessaie de rejoindre une salle.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "61070": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Erreur de communication avec le serveur de jeu",
+    "solution": "La requête vers le serveur a échoué. Réessaie ou vérifie l'état des serveurs Wiimmfi.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "84020": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Déconnexion du serveur de salle (lobby)",
+    "solution": "Tu as été déconnecté pendant la recherche d'adversaires. Relance la recherche de partie.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "85020": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Erreur de connexion pendant la partie",
+    "solution": "Instabilité réseau détectée. Utilise un câble Ethernet si possible ou rapproche la Wii du routeur.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "86420": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Échec de connexion P2P avec les autres joueurs",
+    "solution": "Problème de NAT strict ou de pare-feu. Active l'UPnP sur ta box/routeur ou configure la redirection de ports (DMZ) pour l'IP de ta Wii.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "91010": {
+    "service": "Wiimmfi / Nintendo WFC",
+    "title": "Déconnexion en pleine partie ou salle perdue",
+    "solution": "Connexion instable ou perte de paquets. Rapproche la console du routeur ou privilégie un adaptateur LAN (Ethernet) officiel ou compatible.",
+    "url": "https://wiimmfi.de/error"
+  },
+  "107245": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Échec de connexion lors de la mise à jour ou du service",
+    "solution": "Vérifie tes DNS WiiLink et assure-toi que les chaînes sont à jour.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "107304": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Impossible de se connecter au serveur WiiConnect24",
+    "solution": "Vérifie tes paramètres DNS WiiLink et relance le test de connexion Internet de la Wii.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "107305": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Délai d'attente dépassé sur le serveur WiiConnect24",
+    "solution": "Le serveur n'a pas répondu à temps. Vérifie ta connexion et réessaie plus tard.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "109139": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "WiiConnect24 non activé ou accord non accepté",
+    "solution": "Va dans les paramètres Wii > WiiConnect24, active le service et la connexion en veille, puis vérifie l'acceptation des contrats.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "109140": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Connexion en veille désactivée",
+    "solution": "Active la 'Connexion en veille' dans les paramètres WiiConnect24 de ta console.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "110211": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Erreur d'authentification ou de serveur WiiConnect24",
+    "solution": "Assure-toi que les chaînes WiiLink et les patchs nécessaires sont bien à jour et que le fichier nwc24msg.cfg est correctement généré.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "110213": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Problème avec la boîte de réception / fichier nwc24msg.cfg",
+    "solution": "Le fichier de configuration WiiConnect24 est corrompu ou obsolète. Relance le patcher WiiLink ou WiiLink Mail Patcher pour le régénérer.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "117403": {
+    "service": "WiiConnect24 / WiiLink",
+    "title": "Erreur interne du serveur Wii Mail",
+    "solution": "Problème temporaire côté serveur WiiLink Mail ou configuration de mail invalide. Réessaie plus tard.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "209601": {
+    "service": "Wii Shop / WiiLink",
+    "title": "Erreur de connexion à la chaîne Boutique Wii",
+    "solution": "Vérifie tes DNS et que les patchs de connexion sont actifs. La boutique officielle Nintendo est fermée.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "221001": {
+    "service": "WiiLink / Wii Shop",
+    "title": "Erreur de connexion ou de service WiiLink",
+    "solution": "Vérifie que tu utilises bien le bon DNS et que la chaîne ou le patch installé est à jour.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "354001": {
+    "service": "WiiLink (Wii Room / Food / Demae)",
+    "title": "Impossible de se connecter au serveur de la chaîne WiiLink",
+    "solution": "Vérifie l'état des serveurs WiiLink sur leur Discord, ainsi que tes paramètres DNS et l'installation du WAD de la chaîne.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "354002": {
+    "service": "WiiLink (Wii Room / Food / Demae)",
+    "title": "Erreur de téléchargement des données de la chaîne",
+    "solution": "La chaîne n'a pas pu récupérer les données distantes. Vérifie ta connexion et réessaie plus tard.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "-1022": {
+    "service": "Wii / Installation WAD",
+    "title": "Erreur de contenu ou WAD corrompu",
+    "solution": "Le fichier WAD est peut-être corrompu ou incomplet. Retélécharge-le proprement et réessaie avec YAWM ModMii Edition.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "-1029": {
+    "service": "Wii / Installation WAD",
+    "title": "Erreur lors de l'installation du ticket ou de la chaîne",
+    "solution": "Désinstalle d'abord l'ancienne version de la chaîne si elle existe, puis réinstalle le WAD avec le bon cIOS.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "-1035": {
+    "service": "Wii / Installation WAD",
+    "title": "Impossible de downgrader l'IOS ou la chaîne",
+    "solution": "Tu essaies d'installer une version plus ancienne d'un IOS/chaîne déjà présent. Désinstalle-la d'abord ou utilise un gestionnaire WAD à jour.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "-2011": {
+    "service": "Wii / Installation WAD",
+    "title": "Échec de vérification de signature (Trucha Bug manquant)",
+    "solution": "Ton IOS actuel n'autorise pas l'installation de contenu non signé. Sélectionne un cIOS (comme l'IOS 249) dans ton gestionnaire WAD.",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  },
+  "-4100": {
+    "service": "Wii / Installation WAD",
+    "title": "Erreur de ticket ou de droits d'accès",
+    "solution": "Vérifie que ton fichier WAD n'est pas corrompu et que tu utilises bien YAWM ModMii Edition avec les bons droits (AHBPROT ou cIOS).",
+    "url": "https://wiilink.ca/guide/problemsolving/"
+  }
+}
